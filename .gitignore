@@ -1,0 +1,18 @@
+# Built apps and personal Xcode settings
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Backups and temporary files
+*.backup
+*.new
+*.zip
+
+# Never upload secrets
+.env
+*.key
+*.pem
+*.p12
+*.mobileprovision
